@@ -1,0 +1,96 @@
+Styles for Login page:root {
+    --primary: #9eb8e0;
+    --card-bg: #ffffff;
+}
+
+body {
+    background: #9a6767;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    padding: 40px 16px;
+}
+
+form {
+    background: var(--card-bg);
+    padding: 22px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px #0200000f, 0 2px 6px rgba(0, 0, 0, 0.04);
+    width: 100%;
+    max-width: 380px;
+}
+
+.image {
+    display: block;
+    margin: 0 auto 8px;
+    color: var(--primary);
+}
+
+.heading {
+    text-align: center;
+    margin: 6px 0 14px;
+    font-weight: 700;
+}
+
+.form-control {
+    display: block;
+    width: 100%;
+    padding: .5rem .75rem;
+    border: 1px solid #dfe7ef;
+    border-radius: 6px;
+    outline: none;
+}
+
+.main_password {
+    position: relative
+}
+
+.icon {
+    position: absolute;
+    right: 10px;
+    top: 38px;
+    cursor: pointer;
+    color: var(--muted);
+}
+
+.btn {
+    border-radius: 8px
+}
+
+.text-center {
+    text-align: center
+}
+
+@media (max-width:420px) {
+    form {
+        padding: 16px;
+        border-radius: 10px
+    }
+}
+
+.container {
+    border: 1px solid black;
+    margin-top: 50px;
+    background-color: rgb(18, 17, 15);
+    padding: 4px;
+    border-radius: 6%;
+}
+
+.image {
+    margin-left: 110px;
+}
+
+.icon {
+    margin: -25px 0px 0px 250px;
+}
+
+.main_password {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.heading {
+    margin-left: 70px;
+}

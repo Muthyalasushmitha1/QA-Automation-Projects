@@ -1,0 +1,113 @@
+Styles for Register page:root {
+    --bg: #f8fafc;
+    --card-bg: #ffffff;
+    --primary: #0d6efd;
+    --muted: #6c757d;
+    --danger: #dc3545;
+    --radius: 10px;
+}
+
+.main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 80vh;
+    padding: 2rem 1rem;
+    background: var(--bg);
+}
+
+
+/* Card/form */
+
+form.rounded-2xl {
+    width: 420px;
+    max-width: calc(100% - 2rem);
+    background: var(--card-bg);
+    padding: 1.5rem;
+    border-radius: var(--radius);
+    box-shadow: 0 6px 20px rgba(13, 110, 253, 0.06);
+}
+
+.heading {
+    font-size: 1.4rem;
+    margin: 0.25rem 0 1rem;
+    font-weight: 700;
+    color: var(--primary);
+    text-align: center;
+}
+
+.image {
+    display: block;
+    margin: 0.5rem auto 0.75rem auto;
+    color: var(--primary);
+}
+
+.form-label {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.form-control {
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #e6e9ee;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+}
+
+.form-control:focus {
+    border-color: rgba(13, 110, 253, 0.6);
+    box-shadow: 0 0 0 0.15rem rgba(13, 110, 253, 0.08);
+}
+
+.mb-3 {
+    margin-bottom: 1rem
+}
+
+.btn {
+    background: var(--primary);
+    color: #fff;
+    border: none;
+    padding: 0.55rem 0.9rem;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    opacity: 0.95
+}
+
+.text-danger {
+    color: var(--danger);
+    font-size: 0.9rem;
+    margin-top: 0.35rem
+}
+
+.text-success {
+    color: #198754
+}
+
+.main_password {
+    position: relative
+}
+
+.icon {
+    position: absolute;
+    right: 10px;
+    top: 38px;
+    cursor: pointer;
+    color: var(--muted);
+}
+
+.red {
+    color: var(--danger);
+    margin-left: 6px
+}
+
+@media (max-width: 480px) {
+    form.rounded-2xl {
+        padding: 1rem;
+        width: 340px
+    }
+}
